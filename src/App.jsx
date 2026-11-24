@@ -4,9 +4,9 @@ import Sobre from './components/Sobre'
 import Programacao from './components/Programacao'
 import Atracoes from './components/Atracoes'
 import PerguntasFrequentes from './components/PerguntasFrequentes'
+import Grafico from './components/Grafico'
 import Inscricao from './components/Inscricao'
 import Rodape from './components/Rodape'
-
 
 function App() {
   return (
@@ -18,12 +18,12 @@ function App() {
         <Programacao />
         <Atracoes />
         <PerguntasFrequentes />
+        <Grafico />
         <Inscricao />
       </main>
       <Rodape />
     </>
   )
 }
-
 
 export default App
