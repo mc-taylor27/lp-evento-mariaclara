@@ -27,20 +27,20 @@ function BotaoLembrete() {
   }
 
   return (
-    <div className="mt-6">
+    <>
       <button
         type="button"
         onClick={ativarLembrete}
-        className="rounded-lg bg-orange-600 px-4 py-2 font-semibold text-white hover:bg-orange-700"
+        className="inline-flex min-h-11 cursor-pointer items-center justify-center rounded-lg border border-white/25 bg-transparent px-6 py-3 font-semibold text-white transition-all duration-200 hover:border-white/50 hover:bg-white/5"
       >
         Me lembre do evento
       </button>
       {mensagem && (
-        <p role="status" className="mt-2 text-sm">
+        <p role="status" className="basis-full text-sm text-destaque">
           {mensagem}
         </p>
       )}
-    </div>
+    </>
   );
 }
 
